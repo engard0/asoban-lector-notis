@@ -1,0 +1,11 @@
+---
+description: Estilo y patrones del backend TypeScript
+globs: backend/**/*.ts
+alwaysApply: false
+---
+
+# Backend (TypeScript)
+
+- Express con rutas bajo `/api/`. Config en `src/config`, DB en `src/db` (pool usa `DATABASE_URL` si está definida).
+- Errores: usar el middleware `errorHandler` y logger; no tragar excepciones en blanco.
+- Validación con Joi; auth JWT en `middleware/auth.ts`. Rutas: auth, departments, notifications, tasks, cases, admin.

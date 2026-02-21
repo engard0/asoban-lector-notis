@@ -1,0 +1,10 @@
+---
+description: Convenciones generales del proyecto Court Notification Reader
+alwaysApply: true
+---
+
+# Convenciones del proyecto
+
+- **No hacer commit** salvo que se pida explícitamente.
+- **Tests temporales**: scripts de prueba en `/tmpScripts`. Tests formales en `/tests` (Python) o en la carpeta de tests que use la arquitectura (p. ej. Jest en backend/frontend).
+- **Stack**: Backend Node.js/TypeScript (Express), frontend React/TypeScript (Material UI), PostgreSQL, Redis (BullMQ). Documentación en `/docs`; instalación clásica en `GUIA_INSTALACION.md`.

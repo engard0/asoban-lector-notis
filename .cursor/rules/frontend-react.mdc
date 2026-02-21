@@ -1,0 +1,10 @@
+---
+description: Patrones del frontend React
+globs: frontend/**/*.tsx,frontend/**/*.ts
+alwaysApply: false
+---
+
+# Frontend (React)
+
+- SPA con React, Redux Toolkit, Material UI. Cliente API en `src/services/api.ts` (baseURL desde `REACT_APP_API_URL`).
+- Páginas: Login, Bandeja (Inbox), Detalle notificación, Expedientes, Tareas. Layout compartido en `components/layout`.
